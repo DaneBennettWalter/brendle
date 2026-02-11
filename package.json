@@ -1,0 +1,40 @@
+{
+  "name": "hotelbrendle-orchestrator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An AI-powered dashboard for modern hotel management.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "serve": "vite preview --host --port 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.12.0",
+    "@tailwindcss/typography": "^0.5.16",
+    "@types/recharts": "^1.8.29",
+    "firebase": "^10.12.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^3.1.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.27",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "tailwind",
+    "gemini-api",
+    "hotel-management"
+  ],
+  "author": "AI",
+  "license": "ISC"
+}
